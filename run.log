@@ -26,3 +26,55 @@ WARNING: Static file serving is enabled, but no static folder found at /root/.op
 
 2026-03-04 22:14:47.710 Session with id 04921449-0e1d-4302-ab7e-47419349bbd9 is already connected! Connecting to a new session.
 2026-03-05 07:46:34.620 "server.corsAllowedOrigins" is not a valid config option. If you previously had this config option set, it may have been removed.
+2026-03-05 12:36:02.846 200 GET /_stcore/host-config (1.85.217.130) 114.23ms
+2026-03-05 12:36:02.882 200 GET /_stcore/health (1.85.217.130) 10.11ms
+2026-03-05 12:36:03.488 101 GET /_stcore/stream (1.85.217.130) 33.88ms
+2026-03-05 12:37:40.761 304 GET /_stcore/health (1.85.217.130) 0.32ms
+2026-03-05 12:37:40.901 304 GET /_stcore/host-config (1.85.217.130) 0.32ms
+2026-03-05 12:37:41.484 101 GET /_stcore/stream (1.85.217.130) 0.34ms
+2026-03-05 12:37:59.692 304 GET /_stcore/host-config (1.85.217.130) 0.33ms
+2026-03-05 12:37:59.938 304 GET /_stcore/health (1.85.217.130) 0.30ms
+2026-03-05 12:38:00.559 101 GET /_stcore/stream (1.85.217.130) 0.33ms
+2026-03-05 12:38:20.007 304 GET /_stcore/host-config (1.85.217.130) 0.34ms
+2026-03-05 12:38:21.011 304 GET /_stcore/health (1.85.217.130) 0.31ms
+2026-03-05 12:38:21.350 101 GET /_stcore/stream (1.85.217.130) 0.32ms
+2026-03-05 12:41:18.509 304 GET /_stcore/health (1.85.217.130) 127.47ms
+2026-03-05 12:41:18.534 304 GET /_stcore/host-config (1.85.217.130) 52.42ms
+2026-03-05 12:41:20.103 101 GET /_stcore/stream (1.85.217.130) 18.80ms
+2026-03-05 12:42:26.764 304 GET / (1.85.217.130) 1.50ms
+2026-03-05 12:42:26.906 304 GET /_stcore/health (1.85.217.130) 0.37ms
+2026-03-05 12:42:26.907 304 GET /_stcore/host-config (1.85.217.130) 0.28ms
+2026-03-05 12:42:27.688 304 GET /static/css/main.77d1c464.css (1.85.217.130) 0.40ms
+2026-03-05 12:42:27.690 304 GET /static/media/SourceSansPro-Regular.0d69e5ff5e92ac64a0c9.woff2 (1.85.217.130) 1.19ms
+2026-03-05 12:42:27.785 304 GET /static/js/main.3afeb7b0.js (1.85.217.130) 0.41ms
+2026-03-05 12:42:27.788 304 GET /static/media/SourceSansPro-Bold.118dea98980e20a81ced.woff2 (1.85.217.130) 0.36ms
+2026-03-05 12:42:28.020 304 GET /static/media/SourceSerifPro-SemiBold.5c1d378dd5990ef334ca.woff2 (1.85.217.130) 0.39ms
+2026-03-05 12:42:29.048 304 GET /_stcore/health (1.85.217.130) 0.29ms
+2026-03-05 12:42:29.054 304 GET /_stcore/host-config (1.85.217.130) 0.26ms
+2026-03-05 12:42:29.416 101 GET /_stcore/stream (1.85.217.130) 0.31ms
+2026-03-05 12:42:30.016 304 GET /static/js/2187.796add2e.chunk.js (1.85.217.130) 0.41ms
+2026-03-05 12:42:30.253 304 GET /static/js/5106.51601bd4.chunk.js (1.85.217.130) 0.40ms
+2026-03-05 12:42:30.285 304 GET /static/js/4477.51e44822.chunk.js (1.85.217.130) 0.38ms
+2026-03-05 12:42:30.298 304 GET /static/js/8691.9d96e187.chunk.js (1.85.217.130) 0.30ms
+2026-03-05 12:42:30.304 304 GET /static/js/7956.67c910c9.chunk.js (1.85.217.130) 0.25ms
+2026-03-05 12:42:30.312 304 GET /static/js/9656.acfed299.chunk.js (1.85.217.130) 0.35ms
+2026-03-05 12:42:30.325 304 GET /static/js/7175.719a4c74.chunk.js (1.85.217.130) 0.30ms
+2026-03-05 12:42:30.356 304 GET /static/js/7062.0b3356c0.chunk.js (1.85.217.130) 0.39ms
+2026-03-05 12:42:30.573 304 GET /static/js/8492.943c6f0a.chunk.js (1.85.217.130) 0.39ms
+2026-03-05 12:42:30.601 304 GET /static/js/7898.e00dc21e.chunk.js (1.85.217.130) 0.46ms
+2026-03-05 12:42:31.008 304 GET /static/js/4319.fb3e0b77.chunk.js (1.85.217.130) 0.48ms
+2026-03-05 12:42:31.037 304 GET /static/js/1792.402ab29b.chunk.js (1.85.217.130) 0.41ms
+2026-03-05 12:42:31.061 304 GET /static/js/1307.4f64e4f8.chunk.js (1.85.217.130) 0.40ms
+2026-03-05 12:42:32.605 304 GET /static/css/7898.4bdc00a1.chunk.css (1.85.217.130) 0.39ms
+2026-03-05 12:42:47.903 304 GET /_stcore/health (1.85.217.130) 0.37ms
+2026-03-05 12:42:47.911 304 GET /_stcore/host-config (1.85.217.130) 0.37ms
+2026-03-05 12:42:48.688 101 GET /_stcore/stream (1.85.217.130) 0.34ms
+2026-03-06 04:20:35.730 200 GET / (172.105.128.12) 152.81ms
+2026-03-06 04:36:16.773 200 GET / (45.79.207.129) 3.12ms
+2026-03-06 04:36:30.251 200 GET / (172.236.228.220) 1.87ms
+2026-03-06 10:08:54.055 200 GET / (162.216.150.85) 1.15ms
+2026-03-06 19:36:59.920 405 'GET / (85.217.149.3) 12.18ms
+2026-03-06 22:27:29.237 200 GET / (85.217.149.67) 2.42ms
+2026-03-06 22:27:29.806 200 GET /favicon.png (85.217.149.67) 5.61ms
+2026-03-07 00:06:04.424 200 GET / (162.216.150.46) 1.74ms
+  Stopping...
